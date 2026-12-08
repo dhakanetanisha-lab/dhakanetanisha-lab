@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**dhakanetanisha-lab/dhakanetanisha-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Tanisha Dhakane 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Computer Science Engineering Student | Aspiring Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Exploring technology, building projects, and turning ideas into reality.
+</p>
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 B.Tech Computer Science student at Pimpri Chinchwad University
+- 💻 Interested in Software Development, AI/ML & Cybersecurity
+- 🌱 Currently exploring App Development and Machine Learning
+- 🔭 Building projects that solve real-world problems
+- 🤝 Open to internships, hackathons and collaborations
+
+### 🛠️ Tech Stack
+
+- **Languages:** Python, Java, C++
+- **Web:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express.js, Flask
+- **Interests:** AI/ML, Cybersecurity, Data Structures
+
+### 🚀 Featured Projects
+
+- **PHISHGUARD AI** – Phishing URL detection system
+- **Climate Health AI** – AI-powered climate and disaster impact analysis
+
+### 🌐 Connect With Me
+
+- LinkedIn: [Tanisha Dhakane](https://www.linkedin.com/in/tanisha-dhakane-8231b1307/)
+- Google Developer Profile: [View Profile](https://me.developers.google.com/u/116688016546295478583)
+
+---
+
+<p align="center">
+  ✨ Always learning. Always building. ✨
+</p>
